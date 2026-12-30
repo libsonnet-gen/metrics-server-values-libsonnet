@@ -1,0 +1,10 @@
+{
+  "description": "metrics-server Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "metrics-server",
+    "repo": "https://kubernetes-sigs.github.io/metrics-server",
+    "versionLimit": 4
+  }
+}
